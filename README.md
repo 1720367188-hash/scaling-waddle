@@ -1,6 +1,6 @@
 # scaling-waddle
 
-你好，我是黄易，这是我的第一个 GitHub 仓库。
+你好，这是我的第一个 GitHub 仓库。
 
 ## 我在学什么
 
